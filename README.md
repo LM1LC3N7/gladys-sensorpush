@@ -80,4 +80,4 @@ Their notices are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## License
 
-Apache-2.0 ([LICENSE](LICENSE)). SensorPush is a trademark of its owner.
+Apache-2.0 ([LICENSE](LICENSE)). SensorPush and its logo are trademarks of Cousins and Sears, LLC (dba SensorPush). This integration is free, unofficial and is not affiliated with, endorsed or sponsored by Cousins and Sears, LLC.

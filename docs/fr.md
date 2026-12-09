@@ -208,5 +208,4 @@ sa description officielle, et
 2-Clause, Steven Stallion), la bibliothèque de l'intégration SensorPush Cloud
 de Home Assistant : les routes, la connexion, les champs et leurs unités sont
 portés en JavaScript. Leurs notices sont dans `THIRD_PARTY_NOTICES.md`.
-SensorPush est une marque de son propriétaire ; ce connecteur est gratuit et
-non officiel.
+SensorPush et son logo sont des marques de Cousins and Sears, LLC (SensorPush). Cette intégration est gratuite, non officielle, sans lien avec Cousins and Sears, LLC ni approuvée par Cousins and Sears, LLC.

@@ -193,5 +193,4 @@ from its official description, and
 2-Clause, Steven Stallion), the library of the SensorPush Cloud integration
 of Home Assistant: the routes, the sign-in, the fields and their units are
 ported to JavaScript. Their notices are in `THIRD_PARTY_NOTICES.md`.
-SensorPush is a trademark of its owner; this connector is free and
-unofficial.
+SensorPush and its logo are trademarks of Cousins and Sears, LLC (dba SensorPush). This integration is free, unofficial and is not affiliated with, endorsed or sponsored by Cousins and Sears, LLC.

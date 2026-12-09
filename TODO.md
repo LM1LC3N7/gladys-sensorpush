@@ -168,6 +168,7 @@
     service ignored. M3: the unit column says "none (in the name)". M4/M5:
     sensor ids must be `<digits>.<digits>`, the key keeps every digit (no
     collision), other entries are skipped.
+- Logo (2026-12-09): none, sensorpush.com/legal/info (Terms of Service) lists the SensorPush logo in "SensorPush Content", licensed for personal non-commercial use only with no public display; mention only; owner Cousins and Sears, LLC (dba SensorPush) read there.
 
 ## Ideas
 

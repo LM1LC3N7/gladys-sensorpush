@@ -83,3 +83,5 @@ LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY
 OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF
 SUCH DAMAGE.
 ```
+
+SensorPush and its logo are trademarks of Cousins and Sears, LLC (dba SensorPush). This integration is free, unofficial and is not affiliated with, endorsed or sponsored by Cousins and Sears, LLC.
